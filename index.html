@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#123b32">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&display=swap" rel="stylesheet">
+<title>A Little Christmas Sanctuary 🎄</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="gift-burst" id="giftBurst" aria-hidden="true"></div>
+
+<div class="wrap">
+
+<header class="hero" id="home">
+  <div class="kicker">A little gift for your heart</div>
+  <div class="twinkle">🎄 ✨ 🕯️ ✨ 🎄</div>
+  <h1>A Little Christmas<br>Sanctuary</h1>
+  <p><em id="heroTagline">May this little place bring you happiness.</em></p>
+  <p>Di tengah segala kesibukan, tuntutan, dan hal-hal yang mungkin sedang kamu pikirkan, izinkan dirimu berhenti sebentar di sini.</p>
+  <div class="ornaments">❤️ ⭐ ❄️ 🎁</div>
+  <p class="gift-label">• A Little Christmas Gift from OMKASYS •</p>
+</header>
+
+<nav class="site-nav" aria-label="Navigasi utama">
+  <a href="#home">Beranda</a>
+  <a href="#game">Quiz Natal</a>
+  <a href="#passwordSection">Secret Letters</a>
+  <a href="#reminder">Reminder</a>
+  <a href="#gallery">Galeri</a>
+  <a href="#guestbook">Pesan</a>
+</nav>
+
+<div class="coquette-strip">୨୧ 🎀 ✧ 🎄 ✧ 🎀 ୨୧</div>
+
+<!-- FOTO UTAMA -->
+<div class="photo-slot" id="mainPhotoSlot">
+  <div>
+    <img src="natal.jpeg" alt="Ucapan Natal">
+    🎀 ✨ 🎄
+  </div>
+</div>
+
+<!-- QUIZ NATAL -->
+<section class="card center" id="game">
+  <div class="ribbon">🎀 ✧ ❄️ ✧ 🎀</div>
+  <h2>🎁 Chapter 01: A Little Christmas Quiz</h2>
+  <p class="sub">Jawab pertanyaan Natal berikut untuk membuka hadiah kecilmu.</p>
+
+  <div class="quiz-progress" id="quizProgress">Pertanyaan 1</div>
+  <h3 id="questionText"></h3>
+  <div class="options" id="quizOptions"></div>
+  <div class="feedback" id="gameFeedback" aria-live="polite"></div>
+
+  <button class="primary hidden" id="nextQuestionBtn">
+    Pertanyaan berikutnya ✨
+  </button>
+
+  <button class="primary hidden" id="continueBtn">
+    Lanjut ke hadiah rahasiaku ✨
+  </button>
+</section>
+
+<!-- SECRET LETTERS -->
+<section class="card center hidden" id="passwordSection">
+  <div class="ribbon">୨୧ 💌 ୨୧</div>
+  <h2>🔐 Chapter 02: Secret Letters</h2>
+
+  <div class="ornaments">💌 🌲 🕯️</div>
+
+  <h3>A letter written just for you.</h3>
+
+  <p>
+    Setiap orang memiliki satu kunci rahasia.
+    Masukkan sandi yang kamu terima untuk membuka surat Natalmu.
+  </p>
+
+  <label for="password">
+    <strong>Your secret password</strong>
+  </label>
+
+  <input
+    id="password"
+    type="text"
+    placeholder="Masukkan sandi rahasiamu..."
+    autocomplete="off"
+  >
+
+  <button class="primary" id="unlockBtn">
+    Unlock my letter 💌
+  </button>
+
+  <div class="feedback" id="passwordFeedback" aria-live="polite"></div>
+</section>
+
+<section class="card center hidden" id="duplicateChoice">
+  <h2>💌 Two little letters for you</h2>
+  <p>Password ini membuka dua surat. Pilih surat yang ingin kamu baca.</p>
+  <div id="duplicateButtons" class="options"></div>
+</section>
+
+<section class="card hidden" id="letterSection">
+  <div class="letter">
+
+    <div class="center ornaments">✉️ ✨ 🌿</div>
+
+    <h2 class="center">A Letter For You</h2>
+
+    <h3 class="letter-title" id="letterTitle"></h3>
+
+    <p class="letter-sub" id="letterSubtitle"></p>
+
+    <hr class="rule">
+
+    <div class="letter-body" id="letterBody"></div>
+
+    <hr class="rule">
+
+    <h3 class="center">Merry Christmas, dear soul. ❤️</h3>
+
+    <p class="center">
+      May your heart find the peace it deserves.
+    </p>
+
+    <p class="center sub">
+      You are loved. You are enough. And you are never alone.
+    </p>
+
+    <div class="center">
+      <button class="green" id="closeLetter">Tutup surat ♡</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- REMINDER -->
+<section class="card center reminder-card" id="reminder">
+  <div class="ribbon">⭐ ✧ ❄️ ✧ ⭐</div>
+
+  <p class="tiny reminder-kicker">
+    A LITTLE NOTE FOR YOUR HEART
+  </p>
+
+  <h2 id="reminderTitle">A Little Reminder</h2>
+
+  <h3 id="reminderQuote">
+    May your heart find reasons to smile, even in the little things.
+  </h3>
+
+  <p id="reminderText">
+    Semoga Natal kali ini membawa kehangatan, kedamaian,
+    dan harapan baru untuk kita semua.
+  </p>
+
+  <div class="ornaments">🎄 ❤️ 🎄</div>
+
+  <strong style="color:var(--red)">With love, always.</strong>
+</section>
+
+<!-- GALERI -->
+<section class="card" id="gallery">
+  <div class="center">
+    <h2>📸 Our Christmas Memories</h2>
+    <p class="sub">
+      Potongan kecil dari cerita dan kebersamaan OMKASYS.
+    </p>
+  </div>
+
+  <div id="galleryGrid" class="gallery-grid">
+    <div class="gallery-empty">
+      Foto-foto Natal akan ditampilkan di sini. ✨
+    </div>
+  </div>
+</section>
+
+<!-- PESAN PENGUNJUNG -->
+<section class="card" id="guestbook">
+  <div class="center">
+    <h2>💌 Leave a Little Message</h2>
+    <p class="sub">
+      Tinggalkan ucapan Natal atau pesan hangat untuk OMKASYS.
+    </p>
+  </div>
+
+  <label for="guestName">Nama (boleh dikosongkan)</label>
+
+  <input
+    id="guestName"
+    type="text"
+    maxlength="40"
+    placeholder="Nama kamu..."
+  >
+
+  <label for="guestMessage">Pesan Natal</label>
+
+  <textarea
+    id="guestMessage"
+    rows="3"
+    maxlength="500"
+    placeholder="Tuliskan pesanmu di sini..."
+  ></textarea>
+
+  <div class="center">
+    <button class="primary" id="sendGuestMessage">
+      Kirim pesan ♡
+    </button>
+  </div>
+
+  <div class="feedback" id="guestFeedback" aria-live="polite"></div>
+
+  <div id="guestMessages" class="guest-messages"></div>
+</section>
+
+<!-- OWNER DASHBOARD -->
+<section class="card admin" id="ownerArea">
+
+<details>
+
+<summary>Area Pemilik Website — Dashboard Edit</summary>
+
+<p class="admin-intro">
+  Menu ini khusus pemilik. Pengunjung hanya dapat melihat halaman,
+  menjawab quiz, membaca surat, melihat galeri, dan mengirim pesan.
+</p>
+
+<!-- LOGIN OWNER -->
+<div id="ownerLogin" class="owner-panel">
+
+  <h3>🔐 Owner Login</h3>
+
+  <label for="ownerPin">PIN pemilik</label>
+
+  <input
+    id="ownerPin"
+    type="password"
+    placeholder="Masukkan PIN pemilik"
+    autocomplete="current-password"
+  >
+
+  <button class="primary" id="ownerLoginBtn">
+    Masuk sebagai Owner
+  </button>
+
+  <div class="feedback" id="ownerLoginFeedback" aria-live="polite"></div>
+
+  <p class="tiny">
+    PIN awal: OMKASYS2026. Ganti PIN dari menu Pengaturan setelah login.
+  </p>
+
+</div>
+
+<!-- DASHBOARD -->
+<div id="ownerDashboard" class="hidden">
+
+  <div class="owner-top">
+    <strong>Dashboard Pemilik 🎀</strong>
+    <button class="ghost" id="ownerLogoutBtn">Keluar</button>
+  </div>
+
+  <div class="owner-tabs">
+
+    <button class="owner-tab active" data-tab="tabQuestions">
+      Quiz
+    </button>
+
+    <button class="owner-tab" data-tab="tabLetters">
+      Secret Letters
+    </button>
+
+    <button class="owner-tab" data-tab="tabReminder">
+      Reminder
+    </button>
+
+    <button class="owner-tab" data-tab="tabGallery">
+      Galeri
+    </button>
+
+    <button class="owner-tab" data-tab="tabMessages">
+      Pesan
+    </button>
+
+    <button class="owner-tab" data-tab="tabSettings">
+      Pengaturan
+    </button>
+
+  </div>
+
+  <!-- EDIT QUIZ -->
+  <div class="owner-tab-panel" id="tabQuestions">
+
+    <h3>📝 Kelola pertanyaan Quiz</h3>
+
+    <div id="questionEditor"></div>
+
+    <h4>Tambah pertanyaan baru</h4>
+
+    <input id="newQuestion" placeholder="Tulis pertanyaan...">
+
+    <textarea
+      id="newOptions"
+      rows="4"
+      placeholder="Satu pilihan per baris, contoh: Merah&#10;Putih&#10;Hijau&#10;Ungu"
+    ></textarea>
+
+    <input
+      id="newCorrect"
+      placeholder="Jawaban benar (harus sama dengan salah satu pilihan)"
+    >
+
+    <button class="primary" id="addQuestionBtn">
+      + Tambah pertanyaan
+    </button>
+
+  </div>
+
+  <!-- EDIT LETTERS -->
+  <div class="owner-tab-panel hidden" id="tabLetters">
+
+    <h3>💌 Kelola Secret Letters</h3>
+
+    <p>
+      Owner dapat menambah, mengubah, atau menghapus surat dan sandinya.
+    </p>
+
+    <div id="letterEditor"></div>
+
+    <h4>Tambah surat baru</h4>
+
+    <input id="newLetterPassword" placeholder="Password surat">
+
+    <input id="newLetterTitle" placeholder="Judul surat">
+
+    <input id="newLetterSubtitle" placeholder="Subjudul surat">
+
+    <textarea
+      id="newLetterParagraphs"
+      rows="5"
+      placeholder="Isi surat — satu paragraf per baris"
+    ></textarea>
+
+    <button class="primary" id="addLetterBtn">
+      + Tambah surat
+    </button>
+
+  </div>
+
+  <!-- EDIT REMINDER -->
+  <div class="owner-tab-panel hidden" id="tabReminder">
+
+    <h3>⭐ Edit A Little Reminder</h3>
+
+    <label>Judul</label>
+    <input id="editReminderTitle">
+
+    <label>Kutipan utama</label>
+    <textarea id="editReminderQuote" rows="2"></textarea>
+
+    <label>Pesan penutup</label>
+    <textarea id="editReminderText" rows="3"></textarea>
+
+    <button class="primary" id="saveReminderBtn">
+      Simpan Reminder
+    </button>
+
+  </div>
+
+  <!-- EDIT GALERI -->
+  <div class="owner-tab-panel hidden" id="tabGallery">
+
+    <h3>📸 Kelola Galeri</h3>
+
+    <p>
+      Masukkan URL gambar atau nama file gambar yang berada
+      satu folder dengan HTML (contoh: natal-omk.jpg).
+    </p>
+
+    <input id="galleryCaption" placeholder="Keterangan foto">
+
+    <input id="gallerySource" placeholder="Nama file atau URL gambar">
+
+    <button class="primary" id="addGalleryBtn">
+      + Tambah foto
+    </button>
+
+    <div id="galleryEditor"></div>
+
+  </div>
+
+  <!-- PESAN -->
+  <div class="owner-tab-panel hidden" id="tabMessages">
+
+    <h3>💬 Pesan dari pengunjung</h3>
+
+    <div id="ownerMessageList"></div>
+
+    <button class="ghost" id="clearMessagesBtn">
+      Hapus semua pesan
+    </button>
+
+  </div>
+
+  <!-- PENGATURAN -->
+  <div class="owner-tab-panel hidden" id="tabSettings">
+
+    <h3>⚙️ Pengaturan Website</h3>
+
+    <label>Tagline utama</label>
+    <input id="editTagline">
+
+    <label>PIN Owner baru</label>
+
+    <input
+      id="editOwnerPin"
+      type="password"
+      placeholder="Isi jika ingin mengganti PIN"
+    >
+
+    <button class="primary" id="saveSettingsBtn">
+      Simpan Pengaturan
+    </button>
+
+  </div>
+
+  <div class="feedback" id="ownerFeedback" aria-live="polite"></div>
+
+</div>
+
+<hr>
+
+<h3>Panduan foto & penggunaan</h3>
+
+<ol>
+  <li>Letakkan file HTML dan foto dalam folder yang sama, lalu masukkan nama file foto ke menu Galeri, misalnya <code>foto-natal.jpg</code>.</li>
+  <li>Gunakan URL gambar publik jika website sudah online dan gambar di-host secara publik.</li>
+  <li>Gunakan menu Quiz untuk menambah banyak pertanyaan, pilihan jawaban, dan jawaban benar.</li>
+  <li>Gunakan menu Secret Letters untuk mengelola password, judul, subjudul, serta isi surat. Setiap paragraf ditulis pada baris terpisah.</li>
+  <li>Gunakan menu Reminder untuk mengganti tulisan di bagian “A Little Reminder”.</li>
+</ol>
+
+<p>
+  <strong>Catatan penting:</strong>
+  Versi file tunggal ini menyimpan perubahan di browser/perangkat
+  yang digunakan (localStorage). Perubahan tidak otomatis muncul
+  di perangkat pengunjung lain dan PIN bukan keamanan server.
+  Untuk website publik multi-perangkat, hubungkan Firebase Authentication
+  + Firestore dan pasang Security Rules; password surat perlu divalidasi
+  server-side melalui Cloud Function.
+</p>
+
+</details>
+</section>
+
+<!-- PENUTUP -->
+<section class="card ending">
+
+  <div class="ribbon">🎀 ✧ 🎄 ✧ 🎁 ✧ 🎄 ✧ 🎀</div>
+
+  <h2>One Last Little Note ♡</h2>
+
+  <p>
+    <strong>
+      Setiap kenangan di tahun ini adalah pembelajaran untuk
+      melangkah di tahun depan. Jika engkau bahagia dan ingin
+      posting kalimat ini, silakan tag akun @Omkasys yang profilnya
+      biru hitam yak. Kami tunggu respon kaliannnn!
+    </strong>
+  </p>
+
+  <div class="coquette-strip">
+    ❤️ Merry Christmas & Happy New Year! ❤️
+  </div>
+
+</section>
+
+<footer class="footer">
+  Made with love, especially for you · Christmas 2026 🎄
+</footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
